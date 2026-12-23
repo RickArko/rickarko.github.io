@@ -33,7 +33,7 @@
       "label": "demand forecasts generated every week"
     },
     {
-      "value": "30% → 15%",
+      "value": "25% → 15%",
       "label": "daily forecast error after replacing hundreds of site-level models"
     }
   ],
