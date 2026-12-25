@@ -33,8 +33,9 @@
           "duration": "February 2022 – May 2026",
           "headline": "Technical lead and owner of the Databricks and Azure ML platform behind forecasting, delivery-time prediction, inventory replenishment, and labor planning for an e-commerce fulfillment network.",
           "highlights": [
-            "Replaced hundreds of site-specific Prophet and ARIMA models with one ML forecasting engine, cutting daily weighted error from 25% to 15%.",
-            "Built delivery-time prediction for 100M+ orders a year with quantile regression and conformal calibration, and demand forecasting across 1M+ series every week.",
+            "Replaced hundreds of site-specific Prophet and ARIMA models with one ML forecasting engine, cutting site-level daily error from 25% to 15%.",
+            "Built delivery-time prediction for 100M+ orders a year with quantile regression and conformal calibration.",
+            "Forecast daily demand up to a year ahead for 30,000 products at 50 fulfillment centers (1.5M series), from as little as two weeks of history.",
             "Built simulation and backtesting engines for forecasting, replenishment, and delivery estimates, so models were judged on business KPIs before release.",
             "Shipped a delivery-estimate service on a tight deadline to onboard a multi-billion-dollar account: distilled the model into a static lookup that kept 80% of the modeled lift, and load-tested it with Docker Compose and Locust.",
             "Set engineering standards (git, CI/CD, linting, tests, backtests) across about 50 data science repositories, and wrote interview case studies used in dozens of senior and staff interviews.",

@@ -29,8 +29,8 @@
       "label": "orders a year scored by the delivery-time models I built at ShipBob"
     },
     {
-      "value": "1M+",
-      "label": "demand forecasts generated every week"
+      "value": "1.5M",
+      "label": "product-location series of daily demand, forecast up to a year ahead"
     },
     {
       "value": "25% → 15%",
